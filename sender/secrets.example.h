@@ -1,4 +1,3 @@
-// Copy this file to secrets.h and enter your receiver's MAC. Never commit secrets.h.
 #pragma once
 #include <stdint.h>
 
